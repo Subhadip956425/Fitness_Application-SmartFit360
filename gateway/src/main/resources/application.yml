@@ -1,0 +1,39 @@
+spring:
+  application:
+    name: api-gateway
+
+  config:
+    import: optional:configserver:http://localhost:8888
+
+##    Define Routing
+##   for user service
+#  cloud:
+#    gateway:
+#      routes:
+#        - id: user-service
+#          uri: lb://USER-SERVICE
+#          predicates:
+#            - Path=/api/users/**
+#
+##        for activity service
+#        - id: activity-service
+#          uri: lb://ACTIVITY-SERVICE
+#          predicates:
+#            - Path=/api/activities/**
+#
+##        for activity service
+#        - id: ai-service
+#          uri: lb://AI-SERVICE
+#          predicates:
+#            - Path=/api/recommendations/**
+#
+#
+## Connect with eureka server
+#eureka:
+#  client:
+#    service-url:
+#      defaultZone: http://localhost:8761/eureka/
+#
+#
+#server:
+#  port: 8080
